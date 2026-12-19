@@ -383,6 +383,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Companion Apps & Tools
 - [Onepilot](https://onepilotapp.com) — iOS app to SSH into remote servers and run Claude Code from your phone
+- [Iconik AI](https://www.iconikai.com/skills) — Registry of versioned, security-scanned agent skills you can install into Claude Code over MCP
 
 ### Knowledge Management
 - [bedrock](./plugins/bedrock)
